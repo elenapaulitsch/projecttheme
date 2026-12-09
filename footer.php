@@ -59,6 +59,29 @@
         ?>
       </nav>
     </div>
+
+    <?php
+    $privacy_url = get_privacy_policy_url();
+    if ( ! $privacy_url ) {
+      $privacy_page = get_page_by_path( 'datenschutz' );
+      if ( ! $privacy_page ) {
+        $privacy_page = get_page_by_path( 'privacy-policy' );
+      }
+      $privacy_url = $privacy_page ? get_permalink( $privacy_page ) : home_url( '/datenschutz/' );
+    }
+
+    $legal_page = get_page_by_path( 'impressum' );
+    if ( ! $legal_page ) {
+      $legal_page = get_page_by_path( 'legal-notice' );
+    }
+    $legal_url = $legal_page ? get_permalink( $legal_page ) : home_url( '/impressum/' );
+    ?>
+
+    <nav class="footer-legal" aria-label="<?php esc_attr_e( 'Legal', 'textdomaintomodify' ); ?>">
+      <a href="<?php echo esc_url( $privacy_url ); ?>"><?php esc_html_e( 'Datenschutzerklärung', 'textdomaintomodify' ); ?></a>
+      <span aria-hidden="true">/</span>
+      <a href="<?php echo esc_url( $legal_url ); ?>"><?php esc_html_e( 'Impressum', 'textdomaintomodify' ); ?></a>
+    </nav>
   </footer><!-- #colophon -->
 </div><!-- #page -->
 
