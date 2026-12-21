@@ -383,6 +383,48 @@
   color: white;
 }
 
+.wein-button .card-grid__title {
+  font-size: 1.125rem;
+}
+
+.wein-button .card-grid__text,
+.wein-button .card-grid__bold-text {
+  font-size: 0.875rem;
+}
+
+.wein-button .card-grid__body {
+  padding-left: 2.875rem;
+}
+
+.wein-button__action {
+  display: flex;
+  justify-content: center;
+  margin-top: clamp(1.5rem, 3vw, 2rem);
+}
+
+.wein-button__link {
+  display: inline-flex;
+  min-height: 2.5rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  background-color: var(--theme-color-primary);
+  color: var(--theme-tertiary);
+  font-family: var(--theme-font-family);
+  font-size: 0.75rem;
+  font-weight: 400;
+  line-height: 1;
+  padding: 0.75rem 2rem;
+  text-align: center;
+  transition: var(--theme-transition);
+}
+
+.wein-button__link:hover,
+.wein-button__link:focus {
+  background-color: var(--theme-color-secondary);
+  color: var(--theme-tertiary);
+}
+
 
 /*** Image Slider ***/
 

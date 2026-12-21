@@ -12,6 +12,7 @@
 :root {
   --theme-color-primary: #4C674C;
   --theme-color-secondary: #000000;
+  --theme-color-body: #fff;
   --theme-tertiary: rgb(255,255,255);
   --theme-color-accent: rgb(255,255,255);
   --theme-color-accent-2: rgb(0, 0, 0);

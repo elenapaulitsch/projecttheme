@@ -137,6 +137,9 @@ while (have_rows('page_modules')) : the_row();
     case 'breaker':
       get_template_part('template-parts/flex/layout', 'breaker'); break;
 
+    case 'wein_button':
+      get_template_part('template-parts/flex/layout', 'wein-button'); break;
+
     case 'code_editor':
       get_template_part('template-parts/flex/layout', 'code-editor'); break;
 
