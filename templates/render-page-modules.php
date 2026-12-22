@@ -95,6 +95,12 @@ while (have_rows('page_modules')) : the_row();
     case 'panel_image_content_reverse':
       get_template_part('template-parts/flex/layout', 'panel-image-content-reverse'); break;
 
+    case 'panel_image_space_right':
+      get_template_part('template-parts/flex/layout', 'panel-image-space-right'); break;
+
+    case 'panel_image_two_text':
+      get_template_part('template-parts/flex/layout', 'panel-image-two-text'); break;
+
     case 'panel_image_double':
       get_template_part('template-parts/flex/layout', 'panel-image-double'); break;
 
