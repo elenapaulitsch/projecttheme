@@ -497,12 +497,12 @@
 }
 
 .wein-button .card-grid__title {
-  font-size: 1.125rem;
+  font-size: 1.25rem;
 }
 
 .wein-button .card-grid__text,
 .wein-button .card-grid__bold-text {
-  font-size: 0.875rem;
+  font-size: 1rem;
 }
 
 .wein-button .card-grid__body {
